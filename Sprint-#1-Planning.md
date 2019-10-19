@@ -27,4 +27,6 @@ The primary goal for this sprint is to get the layouts for all the template styl
 
 10/7: Team met before class to check progress on proposed features.
 
+10/14: 
+
 
