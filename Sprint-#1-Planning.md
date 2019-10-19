@@ -8,11 +8,13 @@ The primary goal for this sprint is to get the layouts for all the template styl
 4. As a user, I want my website to grab the appropriate audience. Whether they are students, employers, or friends so that they can view the information they like to see.
 
 # Tasks
-1. Create the layout for the business template
-2. Create a general footer that can be applied to any template style
+1. Create the layout for the business template.
+2. Create a general footer that can be applied to any template style.
+3. Create the layout for the student template.
+4. Create template icons to navigate through different layouts. 
 
 # Team Capacity
-**Asia**:2 hours outside of class weekly.
+**Asia**: 2 hours outside of class weekly.
 
 **Joe**: 2 hours outside of class weekly.
 
