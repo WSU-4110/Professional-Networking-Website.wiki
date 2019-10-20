@@ -18,6 +18,8 @@ The primary goal for this sprint is to get the layouts for all the template styl
 4. Create template icons to navigate through different layouts. 
 5. Create personal template layout where user is able to maintain information about information pertaining to self interests.
 6. Allow user to input information and photos in selected locations.
+7. Allow user to view public repos.
+8. Allow user to select text customization pre-sets.
 
 # Team Capacity
 **Asia**: 2 hours outside of class weekly.
@@ -26,15 +28,17 @@ The primary goal for this sprint is to get the layouts for all the template styl
 
 **Jozef**: 2 hours outside of class weekly.
 
-**Mallory**:
+**Mallory**: 2 hours outside of class weekly.
 
 # Planning Meeting
-*check-ins every few days through WhatsApp*
+*check-ins every few days through WhatsApp as well as in class*
 
 10/2: Team decided on sprint 1 features.
 
 10/7: Team met before class to check progress on proposed features.
 
-10/14: 
+10/14: Team discussed using GitHub and some story information
+
+10/17: Stories were discussed as a group and tasks were assigned
 
 
