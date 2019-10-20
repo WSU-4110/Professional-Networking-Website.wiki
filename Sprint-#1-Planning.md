@@ -8,6 +8,8 @@ The primary goal for this sprint is to get the layouts for all the template styl
 4. As a user, I want my website to grab the appropriate audience. Whether they are students, employers, or friends so that they can view the information they like to see.
 5. User Story: As a potential user of maintaining personal interests, I want to be able to save all of my information in one place, so that everything that I take an interest in is recorded.
 6. User Story: As a potential user, I want to be able to express myself to the fullest, inserting text and photos as needed.
+7. As a user, I want to be able to publicly view all code and other files for the three template websites.
+8. As a user, I want to be able to select from groups of pre-made font settings.
 
 # Tasks
 1. Create the layout for the business template.
