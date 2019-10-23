@@ -41,4 +41,6 @@ The primary goal for this sprint is to get the layouts for all the template styl
 
 10/17: Stories were discussed as a group and tasks were assigned
 
+10/21: Discussed GitHub processes and became more comfortable with using Git, discussed template design and other tasks for Sprint One
+
 
