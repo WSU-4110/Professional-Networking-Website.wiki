@@ -1,5 +1,3 @@
-# Sprint 2 Retro
-
 ## Features Completed:
 * Software Design- we followed good architecture and naming conventions
 * Coding Convention- the code is well organized, with appropriately descriptive names
